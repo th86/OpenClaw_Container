@@ -96,7 +96,7 @@ Don't worry about the "Gateway failed to start" message. Telegram will send you 
 openclaw pairing approve telegram <code_from_telegram>
 ```
 
-##Troubleshooting
+## Troubleshooting
 
 * No response from Telegram bot, or getting "gateway refused to connection" error 
 Because OpenClaw daemons can hide behind a defunct process, run
