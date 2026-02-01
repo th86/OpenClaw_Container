@@ -59,7 +59,7 @@ curl -fsSL https://ollama.com/install.sh | sh
 
 Pull the smallest tool-calling model `qwen3:0.6b` (600 MB)
 ```
-ollama serve 
+systemctl start ollama
 ollama pull qwen3:0.6b
 ```
 
