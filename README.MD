@@ -87,7 +87,7 @@ When prompted:
 “How do you want to hatch your bot?” → Select "Do this later"
 
 ```
-openclaw gateway start
+ollama launch openclaw
 ```
 
 Don't worry about the "Gateway failed to start" message. Telegram will send you a code
